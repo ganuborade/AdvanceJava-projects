@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Book Details</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            padding: 20px;
+        }
+
+        .form-card {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 480px;
+            border-top: 5px solid #f1c40f; /* Yellow accent line to match the dashboard's "Update" card */
+        }
+
+        h2 {
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-size: 26px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 14px;
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #495057;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ced4da;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        /* Focus state uses the gold/yellow update accent ring */
+        .input-group input:focus {
+            outline: none;
+            border-color: #f1c40f;
+            box-shadow: 0 0 0 3px rgba(241, 196, 15, 0.25);
+        }
+
+        .form-row {
+            display: flex;
+            gap: 16px;
+        }
+
+        /* Removes arrow spinners from numeric fields */
+        .input-group input[type="number"]::-webkit-outer-spin-button,
+        .input-group input[type="number"]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        .btn-update {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #f1c40f;
+            color: #2c3e50; /* Darker text color on gold button for strong contrast/accessibility */
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            margin-top: 10px;
+        }
+
+        .btn-update:hover {
+            background-color: #f39c12;
+            color: #ffffff;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #6c757d;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: #e67e22;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-card">
+        <h2>Update Book Details</h2>
+        <p class="subtitle">Specify a unique book identifier code to overwrite its current catalog data.</p>
+
+        <form action="update" method="post">
+            
+            <!-- Primary identifier code placed first -->
+            <div class="input-group">
+                <label for="code">Book Code</label>
+                <input type="text" id="code" name="code" required placeholder="e.g., B101">
+            </div>
+
+            <!-- Modifiable pricing and metrics values placed side by side -->
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="price">New Price (₹)</label>
+                    <input type="number" id="price" name="price" step="0.01" required placeholder="0.00">
+                </div>
+                
+                <div class="input-group">
+                    <label for="qty">New Quantity</label>
+                    <input type="number" id="qty" name="qty" required placeholder="0">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-update">UPDATE RECORD</button>
+        </form>
+
+        <a href="index.jsp" class="back-link">← Go Back</a>
+    </div>
+
+</body>
+</html>

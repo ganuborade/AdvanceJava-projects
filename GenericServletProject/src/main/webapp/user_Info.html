@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>User Registration</title>
+</head>
+<body>
+	<h2>User Registration Page</h2>
+	
+	<form action="info" method="post">
+		<label>UserId:</label>
+		<input type="text" name="uid"><br><br>
+		<label>UserName:</label>
+		<input type="text" name="uname"><br><br>
+		<label>MailId:</label>
+		<input type="email" name="mid"><br><br>
+		<label>Phone:</label>
+		<input type="number" name="phno"><br><br>
+		<label>Gender:</label>
+		<input type="radio" name="gender" value="male">Male 
+		<input type="radio" name="gender" value="female">FeMale
+		<input type="radio" name="gender" value="others">Others<br><br>
+		<label>Course:</label>
+		<select name="course">
+		<option value="">---Select Course--</option>
+		<option value="java">Java</option>
+		<option value="c">C</option>
+		<option value="data analytics">Data Analytics</option>
+		</select>
+		<br><br>
+		<label>Hobbies:</label>
+		<input type="checkbox" name="hobby" value="swimming">Swimming
+		<input type="checkbox" name="hobby" value="playing">Playing
+		<input type="checkbox" name="hobby" value="dancing">Dancing
+		<input type="checkbox" name="hobby" value="singing">Singing
+		<br><br>
+		<input value="Submit" type="submit">
+	</form>
+</body>
+</html>

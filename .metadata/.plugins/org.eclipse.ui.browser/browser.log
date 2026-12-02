@@ -1,0 +1,40 @@
+
+Aug 25, 2026 17:23:19.15 NEW SESSION
+Aug 25, 2026 17:23:19.16 [1956:16048:0825/172319.155:ERROR:components\edge_ess\vbs_encoder.cc:100] LoadEnclaveImageW failed, error code 577
+Aug 25, 2026 17:23:19.47 [1956:16048:0825/172319.473:ERROR:chrome\browser\component_updater\edge_language_detection_model_installer.cc:97] Edge Language Detection Model: On-demand update failed with error: 5
+Aug 25, 2026 17:23:20.18 [1956:16048:0825/172320.185:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+Aug 25, 2026 17:23:42.68 [1956:16048:0825/172342.687:ERROR:components\edge_smartscreen\browser\smartscreen_dns_resolver.cc:109] SmartScreenDnsResolver::OnComplete Error: -106 DidTimeOut: 0 URL: https://ntp.msn.com/edge/ntp?locale=en-US&title=New%20tab&dsp=1&sp=Bing&feed_dis=always&en_widget_reg=false&prerender=1&PC=HCTS&ucpdpc=UCPD
+
+Aug 26, 2026 09:47:06.59 NEW SESSION
+Aug 26, 2026 09:47:06.59 [15084:9140:0826/094706.588:ERROR:components\edge_ess\vbs_encoder.cc:100] LoadEnclaveImageW failed, error code 577
+Aug 26, 2026 09:47:07.68 [15084:9140:0826/094707.688:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+
+Aug 26, 2026 16:52:54.38 NEW SESSION
+Aug 26, 2026 16:52:54.40 [8736:12380:0826/165254.388:ERROR:components\edge_ess\vbs_encoder.cc:100] LoadEnclaveImageW failed, error code 577
+Aug 26, 2026 16:52:54.80 [8736:12380:0826/165254.805:ERROR:chrome\browser\component_updater\edge_language_detection_model_installer.cc:97] Edge Language Detection Model: On-demand update failed with error: 5
+Aug 26, 2026 16:52:55.40 [8736:12380:0826/165255.400:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+Aug 26, 2026 16:52:55.42 [8736:6984:0826/165255.422:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 16:52:57.93 [8736:6984:0826/165257.937:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 16:52:58.92 [8736:12380:0826/165258.923:ERROR:components\edge_smartscreen\browser\smartscreen_dns_resolver.cc:109] SmartScreenDnsResolver::OnComplete Error: -106 DidTimeOut: 0 URL: https://ntp.msn.com/edge/ntp?locale=en-US&title=New%20tab&dsp=1&sp=Bing&feed_dis=always&en_widget_reg=false&prerender=1&PC=HCTS&ucpdpc=UCPD
+Aug 26, 2026 16:53:04.21 [8736:6984:0826/165304.213:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 16:53:13.60 [8736:12480:0826/165313.604:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 16:53:27.68 [8736:6984:0826/165327.683:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 16:53:48.79 [8736:6984:0826/165348.794:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 16:54:20.46 [8736:6984:0826/165420.461:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 16:55:39.57 [8736:6984:0826/165539.574:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 17:12:19.12 [8736:2816:0826/171219.121:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 17:20:51.83 [8736:12480:0826/172051.832:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 26, 2026 17:29:16.05 [8736:1404:0826/172916.054:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+Aug 26, 2026 17:32:39.13 [8736:2816:0826/173239.132:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+Aug 26, 2026 17:33:13.43 [8736:6984:0826/173313.430:ERROR:components\sync\engine\get_updates_processor.cc:424] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+
+Aug 27, 2026 10:43:24.28 NEW SESSION
+Aug 27, 2026 10:43:24.28 [7516:7544:0827/104324.282:ERROR:components\edge_ess\vbs_encoder.cc:100] LoadEnclaveImageW failed, error code 577
+Aug 27, 2026 10:43:25.40 [7516:7544:0827/104325.404:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+
+Aug 31, 2026 15:34:49.61 NEW SESSION
+Aug 31, 2026 15:34:49.62 [15432:9864:0831/153449.613:ERROR:components\edge_ess\vbs_encoder.cc:100] LoadEnclaveImageW failed, error code 577
+Aug 31, 2026 15:34:50.62 [15432:9864:0831/153450.627:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+
+Aug 31, 2026 16:18:43.01 NEW SESSION
+Aug 31, 2026 16:18:43.03 [1752:2276:0831/161843.016:ERROR:components\edge_ess\vbs_encoder.cc:100] LoadEnclaveImageW failed, error code 577

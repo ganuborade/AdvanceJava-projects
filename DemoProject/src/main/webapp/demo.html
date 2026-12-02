@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Course Details</title>
+<style>
+	body{
+		width:300px;
+		border:1px solid black;
+		border-radius:10px;
+		padding:10px;
+		
+	}
+</style>
+</head>
+<body>
+	<form action="course" method="post">
+
+	<h2 style="font-weight:bold; justify-content:center;">Course Registration</h2><hr><br>
+    Course ID:
+    <input type="text" name="cid">
+    <br><br>
+
+    Course Name:
+    <input type="text" name="cname">
+    <br><br>
+
+    Course Duration:
+    <input type="text" name="duration">
+    <br><br>
+
+    Course Fee:
+    <input type="number" name="fee">
+    <br><br>
+
+    Course Mode:
+    <input type="radio" name="mode" value="Online"> Online
+    <input type="radio" name="mode" value="Offline"> Offline
+    <br><br>
+
+    Course Trainer:
+    <input type="text" name="trainer">
+    <br><br>
+
+    <input type="submit" value="Submit" style="padding:3px; border-radius:10px; font-weight:bold; background-color:green;">
+    <input type="reset" value="Clear" style="padding:3px; border-radius:10px; font-weight:bold; background-color:red; margin-left:20px;">
+
+</form>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+	 form{
+	 		
+	 		border: 1px solid gray;
+	 		border-radius: 10px;
+            margin-left:10px;
+          	width:280px;
+          	padding:20px;
+          	justify-content:center;
+        }
+        .submit{
+        	padding:5px;
+        	border-radius:10px;
+        	background-color:green;
+        	
+        }
+        .reset{
+        	padding:5px;
+        	border-radius:10px;
+        	background-color:red;
+        	
+        }
+</style>
+</head>
+<body>
+	
+	
+	<form action="student" method="post">
+	
+		<h2>Student Registration Form</h2><br><br>
+		<label>Student Name:</label><br>
+		<input type="text" name="sname"><br>
+		
+		<label>Email:</label><br>
+		<input type="email" name="email"><br>
+		
+		<label>Password:</label><br>
+		<input type="password" name="password"><br>
+		
+		<label>Age:</label><br>
+		<input type="number" name="age"><br>
+		
+		<label>Date Of Birth:</label><br>
+		<input type="date" name="dob"><br>
+		
+		<label>Gender:</label>
+		<input type="radio" name="gender" value="male">Male
+		<input type="radio" name="gender" value="female">Female
+		<input type="radio" name="gender" value="other">Other<br>
+		
+		<label>Skills:</label><br>
+		<input type="checkbox" name="skills" value="java">Java
+		<input type="checkbox" name="skills" value="python">Python
+		<input type="checkbox" name="skills" value="sql">SQL
+		<input type="checkbox" name="skills" value=".net">.Net<br>
+		
+		<label>Course:</label><br>
+		<select name="course">
+		<option value="">--Select Option--</option>
+		<option value="Java Full satck">Java Full Stack</option>
+		<option value="Python With Gen AI">Python With Gen AI</option>
+		<option value="Data Analytics">Data Analytics</option>
+		</select><br>
+		
+		<label>Address:</label><br>
+		<input type="text" name="address"><br><br>
+	
+		<input value="Register" type="submit" class="submit"> 
+		<input value="Clear" type="reset" class="reset"><br><br>
+	</form>
+</body>
+</html>

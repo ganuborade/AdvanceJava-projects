@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Product Details</title>
+<style>
+	body{
+		width:300px;
+		border:1px solid black;
+		border-radius:10px;
+		padding:10px;
+		 align-items: center;
+	}
+	.submit{
+		border-radius:10px;
+		padding:5px;
+		justify-content:center;
+		 align-items: center;
+	}
+</style>
+</head>
+<body>
+	<form action="product" method="post">
+	
+		<h2>Product Information</h2>
+		ProductId:<input type="text" name="id"><br><br>
+		ProductName:<input type="text" name="name"><br><br>
+		category:<input type="text" name="cate"><br><br>
+		Price:<input type="number" name="price"><br><br>
+		Quantity:<input type="number" name="qnt"><br><br>
+		Brand:<input type="text" name="brand"><br><br>
+		<input type="submit" value="Submit" class="submit">
+	</form>
+</body>
+</html>
